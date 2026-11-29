@@ -1,0 +1,632 @@
+[
+ {
+  "source": "/about-hei/about-amrn.php",
+  "key": "/about/",
+  "destination": "/about"
+ },
+ {
+  "source": "/about-hei/accreditations/dvv.php",
+  "key": "/accreditation/naac/dvv/",
+  "destination": "/accreditation#naac-dvv"
+ },
+ {
+  "source": "/about-hei/accreditations/naac.php",
+  "key": "/accreditation/naac/",
+  "destination": "/accreditation#naac"
+ },
+ {
+  "source": "/about-hei/accreditations/nba.php",
+  "key": "/accreditation/nba/",
+  "destination": "/accreditation#nba"
+ },
+ {
+  "source": "/about-hei/accreditations/nirf.php",
+  "key": "/accreditation/nirf/",
+  "destination": "/accreditation#nirf"
+ },
+ {
+  "source": "/about-hei/annual-report.php",
+  "key": "/about/annual-reports/",
+  "destination": "/about#annual-reports"
+ },
+ {
+  "source": "/about-hei/governing-body.php",
+  "key": "/about/governing-body/",
+  "destination": "/about#governing-body"
+ },
+ {
+  "source": "/about-hei/idp.php",
+  "key": "/about/institutional-development-plan/",
+  "destination": "/about#development-plan"
+ },
+ {
+  "source": "/about-hei/mandatory-disclosure.php",
+  "key": "/disclosures/mandatory-disclosure/",
+  "destination": "/accreditation#mandatory-disclosure"
+ },
+ {
+  "source": "/about-hei/recognition.php",
+  "key": "/accreditation/aicte-approvals/",
+  "destination": "/accreditation#aicte"
+ },
+ {
+  "source": "/about-hei/vision-mission.php",
+  "key": "/about/vision-mission/",
+  "destination": "/about#vision-mission"
+ },
+ {
+  "source": "/academics/academic-calendars.php",
+  "key": "/academics/calendars/",
+  "destination": "/academics"
+ },
+ {
+  "source": "/academics/academic-collaboration.php",
+  "key": "/academics/collaborations/",
+  "destination": "/academics#collaborations"
+ },
+ {
+  "source": "/academics/academic-committee.php",
+  "key": "/academics/academic-council/",
+  "destination": "/academics#academic-council"
+ },
+ {
+  "source": "/academics/bos.php",
+  "key": "/academics/board-of-studies/",
+  "destination": "/academics#board-of-studies"
+ },
+ {
+  "source": "/academics/bos/btech.php",
+  "key": "/academics/board-of-studies/btech/",
+  "destination": "/academics#board-of-studies"
+ },
+ {
+  "source": "/academics/bos/mtech.php",
+  "key": "/academics/board-of-studies/mtech/",
+  "destination": "/academics#board-of-studies"
+ },
+ {
+  "source": "/academics/calendars/institute-academic-calendars.php",
+  "key": "/academics/calendars/",
+  "destination": "/academics"
+ },
+ {
+  "source": "/academics/calendars/university-academic-calendars.php",
+  "key": "/academics/calendars/",
+  "destination": "/academics"
+ },
+ {
+  "source": "/academics/departments.php",
+  "key": "/departments/",
+  "destination": "/courses#heads"
+ },
+ {
+  "source": "/academics/departments/ag/about-department.php",
+  "key": "/departments/agricultural-engineering/",
+  "destination": "/courses/agricultural-engineering"
+ },
+ {
+  "source": "/academics/departments/ag/hod.php",
+  "key": "/departments/agricultural-engineering/",
+  "destination": "/courses/agricultural-engineering"
+ },
+ {
+  "source": "/academics/departments/aiml/about-department.php",
+  "key": "/departments/cse-aiml/",
+  "destination": "/courses/cse-aiml"
+ },
+ {
+  "source": "/academics/departments/ce/about-department.php",
+  "key": "/departments/civil-engineering/",
+  "destination": "/courses/civil-engineering"
+ },
+ {
+  "source": "/academics/departments/ce/hod.php",
+  "key": "/departments/civil-engineering/",
+  "destination": "/courses/civil-engineering"
+ },
+ {
+  "source": "/academics/departments/cs/about-department.php",
+  "key": "/departments/cyber-security/",
+  "destination": "/courses/cyber-security"
+ },
+ {
+  "source": "/academics/departments/cs/hod.php",
+  "key": "/departments/cyber-security/",
+  "destination": "/courses/cyber-security"
+ },
+ {
+  "source": "/academics/departments/cse/about-department.php",
+  "key": "/departments/cse/",
+  "destination": "/courses/cse"
+ },
+ {
+  "source": "/academics/departments/cse/hod.php",
+  "key": "/departments/cse/",
+  "destination": "/courses/cse"
+ },
+ {
+  "source": "/academics/departments/ds/about-department.php",
+  "key": "/departments/cse-data-science/",
+  "destination": "/courses/cse-data-science"
+ },
+ {
+  "source": "/academics/departments/ece/about-department.php",
+  "key": "/departments/ece/",
+  "destination": "/courses/ece"
+ },
+ {
+  "source": "/academics/departments/ece/hod.php",
+  "key": "/departments/ece/",
+  "destination": "/courses/ece"
+ },
+ {
+  "source": "/academics/departments/eee/about-department.php",
+  "key": "/departments/eee/",
+  "destination": "/courses/eee"
+ },
+ {
+  "source": "/academics/departments/eee/hod.php",
+  "key": "/departments/eee/",
+  "destination": "/courses/eee"
+ },
+ {
+  "source": "/academics/departments/hs/about-department.php",
+  "key": "/departments/humanities-sciences/",
+  "destination": "/courses/humanities-sciences"
+ },
+ {
+  "source": "/academics/departments/hs/hod.php",
+  "key": "/departments/humanities-sciences/",
+  "destination": "/courses/humanities-sciences"
+ },
+ {
+  "source": "/academics/departments/me/about-department.php",
+  "key": "/departments/mechanical-engineering/",
+  "destination": "/courses/mechanical-engineering"
+ },
+ {
+  "source": "/academics/departments/me/hod.php",
+  "key": "/departments/mechanical-engineering/",
+  "destination": "/courses/mechanical-engineering"
+ },
+ {
+  "source": "/academics/departments/rbai/about-department.php",
+  "key": "/departments/ai-robotics/",
+  "destination": "/courses/ai-robotics"
+ },
+ {
+  "source": "/academics/hods.php",
+  "key": "/departments/",
+  "destination": "/courses#heads"
+ },
+ {
+  "source": "/academics/library.php",
+  "key": "/academics/library/",
+  "destination": "/academics#library"
+ },
+ {
+  "source": "/administration/coe.php",
+  "key": "/examinations/",
+  "destination": "/exams#exam-cell"
+ },
+ {
+  "source": "/administration/correspondent.php",
+  "key": "/about/leadership/correspondent/",
+  "destination": "/about#leadership"
+ },
+ {
+  "source": "/administration/finance-officer.php",
+  "key": "/about/leadership/finance-officer/",
+  "destination": "/about#leadership"
+ },
+ {
+  "source": "/administration/ombudsperson.php",
+  "key": "/student-support/ombudsperson/",
+  "destination": "/support#ombudsperson"
+ },
+ {
+  "source": "/administration/president.php",
+  "key": "/about/leadership/president/",
+  "destination": "/about#leadership"
+ },
+ {
+  "source": "/administration/principal.php",
+  "key": "/about/leadership/principal/",
+  "destination": "/about#leadership"
+ },
+ {
+  "source": "/admission-enquiry.php",
+  "key": "/admissions/enquire/",
+  "destination": "/enquire"
+ },
+ {
+  "source": "/admissions/admissioncommittee.php",
+  "key": "/admissions/committee/",
+  "destination": "/admissions#committee"
+ },
+ {
+  "source": "/admissions/admission-form.php",
+  "key": "/admissions/apply/",
+  "destination": "/admissions#application-form"
+ },
+ {
+  "source": "/admissions/admission-process.php",
+  "key": "/admissions/process/",
+  "destination": "/admissions#process"
+ },
+ {
+  "source": "/admissions/courses-offered.php",
+  "key": "/programs/",
+  "destination": "/courses"
+ },
+ {
+  "source": "/admissions/fee-refund-policy.php",
+  "key": "/admissions/refund-policy/",
+  "destination": "/admissions#refund-policy"
+ },
+ {
+  "source": "/admissions/fee-structure.php",
+  "key": "/admissions/fee-structure/",
+  "destination": "/admissions#fees"
+ },
+ {
+  "source": "/admissions/prospectus.php",
+  "key": "/admissions/prospectus/",
+  "destination": "/admissions#prospectus"
+ },
+ {
+  "source": "/alumni/alumni-association.php",
+  "key": "/alumni/",
+  "destination": "/campus-life#alumni"
+ },
+ {
+  "source": "/alumni/alumni-membership.php",
+  "key": "/alumni/join/",
+  "destination": "/campus-life#alumni"
+ },
+ {
+  "source": "/campus-life/hostels.php",
+  "key": "/campus-life/hostels/",
+  "destination": "/campus-life#hostels"
+ },
+ {
+  "source": "/campus-life/non_technical_events/B.tech-Freshers-day-2026.php",
+  "key": "/campus-life/events/btech-freshers-day-2026/",
+  "destination": "/campus-life#event-btech-freshers-day-2026"
+ },
+ {
+  "source": "/campus-life/non_technical_events/diploma-freshers-day-2026.php",
+  "key": "/campus-life/events/diploma-freshers-day-2026/",
+  "destination": "/campus-life#event-diploma-freshers-day-2026"
+ },
+ {
+  "source": "/campus-life/non_technical_events/Dussehra-Day-2026.php",
+  "key": "/campus-life/events/dussehra-day-2026/",
+  "destination": "/campus-life#event-dussehra-day-2026"
+ },
+ {
+  "source": "/campus-life/non_technical_events/krishna-janmashtami-day-2026.php",
+  "key": "/campus-life/events/krishna-janmashtami-day-2026/",
+  "destination": "/campus-life#event-krishna-janmashtami-day-2026"
+ },
+ {
+  "source": "/campus-life/non_technical_events/teachers-day-2026.php",
+  "key": "/campus-life/events/teachers-day-2026/",
+  "destination": "/campus-life#event-teachers-day-2026"
+ },
+ {
+  "source": "/campus-life/technical-events.php",
+  "key": "/campus-life/events/?type=technical",
+  "destination": "/campus-life"
+ },
+ {
+  "source": "/committees/anti-drug.php",
+  "key": "/committees/anti-drug/",
+  "destination": "/committees#anti-drug"
+ },
+ {
+  "source": "/committees/anti-ragging.php",
+  "key": "/student-support/anti-ragging/",
+  "destination": "/support#anti-ragging"
+ },
+ {
+  "source": "/committees/anti-sexual-harassment.php",
+  "key": "/student-support/internal-complaints-committee/",
+  "destination": "/support#icc"
+ },
+ {
+  "source": "/committees/canteen.php",
+  "key": "/committees/canteen/",
+  "destination": "/committees#canteen"
+ },
+ {
+  "source": "/committees/college-academic.php",
+  "key": "/committees/college-academic/",
+  "destination": "/committees#college-academic"
+ },
+ {
+  "source": "/committees/disciplinary.php",
+  "key": "/committees/disciplinary/",
+  "destination": "/committees#disciplinary"
+ },
+ {
+  "source": "/committees/edc.php",
+  "key": "/research/incubation-centre/",
+  "destination": "/academics#incubation"
+ },
+ {
+  "source": "/committees/finance.php",
+  "key": "/committees/finance/",
+  "destination": "/committees#finance"
+ },
+ {
+  "source": "/committees/grievance-redressal.php",
+  "key": "/committees/grievance-redressal/",
+  "destination": "/committees#grievance-redressal"
+ },
+ {
+  "source": "/committees/hostel.php",
+  "key": "/committees/hostel/",
+  "destination": "/committees#hostel"
+ },
+ {
+  "source": "/committees/icc.php",
+  "key": "/student-support/internal-complaints-committee/",
+  "destination": "/support#icc"
+ },
+ {
+  "source": "/committees/iiic.php",
+  "key": "/committees/iiic/",
+  "destination": "/committees#iiic"
+ },
+ {
+  "source": "/committees/index.php",
+  "key": "/committees/",
+  "destination": "/committees"
+ },
+ {
+  "source": "/committees/iqac.php",
+  "key": "/accreditation/iqac/",
+  "destination": "/accreditation#iqac"
+ },
+ {
+  "source": "/committees/library.php",
+  "key": "/committees/library/",
+  "destination": "/committees#library"
+ },
+ {
+  "source": "/committees/maintenance.php",
+  "key": "/committees/maintenance/",
+  "destination": "/committees#maintenance"
+ },
+ {
+  "source": "/committees/nss.php",
+  "key": "/campus-life/nss/",
+  "destination": "/campus-life#nss"
+ },
+ {
+  "source": "/committees/professional-science.php",
+  "key": "/committees/professional-science/",
+  "destination": "/committees#professional-science"
+ },
+ {
+  "source": "/committees/public-relations.php",
+  "key": "/committees/public-relations/",
+  "destination": "/committees#public-relations"
+ },
+ {
+  "source": "/committees/sc-st.php",
+  "key": "/student-support/sc-st-cell/",
+  "destination": "/support#sc-st-cell"
+ },
+ {
+  "source": "/committees/self-learning.php",
+  "key": "/placements/",
+  "destination": "/placements"
+ },
+ {
+  "source": "/committees/social-welfare.php",
+  "key": "/committees/social-welfare/",
+  "destination": "/committees#social-welfare"
+ },
+ {
+  "source": "/committees/sports-games.php",
+  "key": "/committees/sports-games/",
+  "destination": "/committees#sports-games"
+ },
+ {
+  "source": "/committees/student-grievance.php",
+  "key": "/student-support/grievance/",
+  "destination": "/support#grievance-committee"
+ },
+ {
+  "source": "/committees/student-welfare.php",
+  "key": "/student-support/counselling/",
+  "destination": "/support#counselling"
+ },
+ {
+  "source": "/committees/transport.php",
+  "key": "/committees/transport/",
+  "destination": "/committees#transport"
+ },
+ {
+  "source": "/committees/women-welfare.php",
+  "key": "/student-support/women-welfare/",
+  "destination": "/support#women-welfare"
+ },
+ {
+  "source": "/contact-us.php",
+  "key": "/contact/",
+  "destination": "/contact"
+ },
+ {
+  "source": "/exam-cell/autonomous/coe.php",
+  "key": "/examinations/",
+  "destination": "/exams#exam-cell"
+ },
+ {
+  "source": "/exam-cell/autonomous/exam-notifications.php",
+  "key": "/examinations/notifications/",
+  "destination": "/exams#notifications"
+ },
+ {
+  "source": "/exam-cell/autonomous/exam-schedules.php",
+  "key": "/examinations/schedules/",
+  "destination": "/exams#schedules"
+ },
+ {
+  "source": "/exam-cell/autonomous/results.php",
+  "key": "/examinations/results/",
+  "destination": "/exams"
+ },
+ {
+  "source": "/exam-cell/autonomous/syllabus.php",
+  "key": "/examinations/syllabus/",
+  "destination": "/exams#syllabus"
+ },
+ {
+  "source": "/exam-cell/jntuk/exam-incharge.php",
+  "key": "/examinations/jntuk/",
+  "destination": "/exams#jntuk"
+ },
+ {
+  "source": "/functional-units/feedback-system.php",
+  "key": "/academics/feedback/",
+  "destination": "/academics#feedback"
+ },
+ {
+  "source": "/functional-units/nonteaching-staff.php",
+  "key": "/about/administrative-staff/",
+  "destination": "/about#administrative-staff"
+ },
+ {
+  "source": "/grievence.php",
+  "key": "/student-support/grievance/",
+  "destination": "/support#grievance-committee"
+ },
+ {
+  "source": "/information-center/circulars-notices.php",
+  "key": "/notices/",
+  "destination": "/notices"
+ },
+ {
+  "source": "/information-center/rti.php",
+  "key": "/disclosures/rti/",
+  "destination": "/accreditation#rti"
+ },
+ {
+  "source": "/information-center/ugc-undertaking.php",
+  "key": "/disclosures/ugc-undertaking/",
+  "destination": "/accreditation#ugc-undertaking"
+ },
+ {
+  "source": "/naac/dvv.php",
+  "key": "/accreditation/naac/dvv/",
+  "destination": "/accreditation#naac-dvv"
+ },
+ {
+  "source": "/naac/nbaesar.php",
+  "key": "/accreditation/nba/esar/",
+  "destination": "/accreditation#nba"
+ },
+ {
+  "source": "/naac/ssr.php",
+  "key": "/accreditation/naac/ssr/",
+  "destination": "/accreditation#naac-ssr"
+ },
+ {
+  "source": "/programs/diploma/index.php",
+  "key": "/programs/diploma/",
+  "destination": "/courses#diploma"
+ },
+ {
+  "source": "/programs/engineering/index.php",
+  "key": "/programs/btech/",
+  "destination": "/courses#btech"
+ },
+ {
+  "source": "/research/incubation-centre.php",
+  "key": "/research/incubation-centre/",
+  "destination": "/academics#incubation"
+ },
+ {
+  "source": "/research/rd-cell.php",
+  "key": "/research/",
+  "destination": "/academics#incubation"
+ },
+ {
+  "source": "/student-life/fda.php",
+  "key": "/campus-life/accessibility-facilities/",
+  "destination": "/campus-life"
+ },
+ {
+  "source": "/student-life/mous.php",
+  "key": "/academics/collaborations/",
+  "destination": "/academics#collaborations"
+ },
+ {
+  "source": "/student-life/nss.php",
+  "key": "/campus-life/nss/",
+  "destination": "/campus-life#nss"
+ },
+ {
+  "source": "/student-life/placements.php",
+  "key": "/placements/",
+  "destination": "/placements"
+ },
+ {
+  "source": "/student-life/sgrc.php",
+  "key": "/student-support/grievance/",
+  "destination": "/support#grievance-committee"
+ },
+ {
+  "source": "/student-life/sports-facilities.php",
+  "key": "/campus-life/sports/",
+  "destination": "/campus-life"
+ },
+ {
+  "source": "/committees/cultural.php",
+  "key": "/committees/cultural/",
+  "destination": "/committees"
+ },
+ {
+  "source": "/committees/examination.php",
+  "key": "/committees/examination/",
+  "destination": "/committees"
+ },
+ {
+  "source": "/committees/itinfra.php",
+  "key": "/committees/itinfra/",
+  "destination": "/committees"
+ },
+ {
+  "source": "/committees/medicalcell.php",
+  "key": "/committees/medicalcell/",
+  "destination": "/committees"
+ },
+ {
+  "source": "/committees/webdevelopment.php",
+  "key": "/committees/webdevelopment/",
+  "destination": "/committees"
+ },
+ {
+  "source": "/nirf/engineering.php",
+  "key": "/accreditation/nirf/engineering/",
+  "destination": "/accreditation#nirf"
+ },
+ {
+  "source": "/nirf/faculty.php",
+  "key": "/accreditation/nirf/faculty/",
+  "destination": "/accreditation#nirf"
+ },
+ {
+  "source": "/nirf/overall.php",
+  "key": "/accreditation/nirf/overall/",
+  "destination": "/accreditation#nirf"
+ },
+ {
+  "source": "/index.php",
+  "key": "/",
+  "destination": "/"
+ }
+]
