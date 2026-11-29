@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "export:enquiries": "node --env-file-if-exists=.env.local scripts/export-submissions.mjs enquiries",
+    "export:grievances": "node --env-file-if-exists=.env.local scripts/export-submissions.mjs grievances"
   },
   "dependencies": {
     "lucide-react": "^1.84.0",
@@ -22,5 +24,8 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
     "tailwindcss": "4.3.3"
+  },
+  "engines": {
+    "node": ">=20.9.0"
   }
 }

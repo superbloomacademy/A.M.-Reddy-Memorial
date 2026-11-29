@@ -124,7 +124,7 @@ export default function GrievanceForm({ token, nonce }) {
           aria-describedby={describedBy('description', true, e.description)}
         />
       </Field>
-      <Field id="attachment" label="Supporting document" hint="PDF, JPG or PNG, max 5 MB." error={e.attachment?.[0]}>
+      <Field id="attachment" label="Supporting document" hint="PDF, JPG or PNG, max 3 MB." error={e.attachment?.[0]}>
         <input
           id="attachment"
           name="attachment"

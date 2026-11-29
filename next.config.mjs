@@ -28,8 +28,8 @@ const nextConfig = {
   trailingSlash: false,
   reactStrictMode: true,
   experimental: {
-    // Grievance attachments are capped at 5 MB in the action; allow multipart overhead.
-    serverActions: { bodySizeLimit: '5.2mb' },
+    // Grievance attachments are capped at 3 MB in the action (Vercel's request limit is 4.5 MB); allow form overhead.
+    serverActions: { bodySizeLimit: '4mb' },
   },
   images: {
     formats: ['image/avif', 'image/webp'],

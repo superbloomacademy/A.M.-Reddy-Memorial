@@ -28,7 +28,7 @@ export async function submitEnquiry(prev, formData) {
   if (!checkFormToken(formData.get('_t'))) return { ok: false, message: 'The form expired or was sent too quickly. Please try again.', fields };
   const ip = await clientIp();
   if (!(await verifyTurnstile(formData.get('cf-turnstile-response'), ip))) return { ok: false, message: 'Please complete the verification check.', fields };
-  if (!rateLimit(`enq:ip:${ip}`, 5, 10 * 60 * 1000)) return { ok: false, message: 'Too many enquiries from this connection. Please call +91 95502 54554.', fields };
+  if (!(await rateLimit(`enq:ip:${ip}`, 5, 10 * 60 * 1000))) return { ok: false, message: 'Too many enquiries from this connection. Please call +91 95502 54554.', fields };
 
   // 2. Validate on the server (never trust the browser).
   const parsed = schema.safeParse(fields);
@@ -36,7 +36,7 @@ export async function submitEnquiry(prev, formData) {
     return { ok: false, message: 'Please correct the highlighted fields.', errors: parsed.error.flatten().fieldErrors, fields };
   }
   const data = parsed.data;
-  if (!rateLimit(`enq:phone:${data.phone}`, 3, 24 * 60 * 60 * 1000)) {
+  if (!(await rateLimit(`enq:phone:${data.phone}`, 3, 24 * 60 * 60 * 1000))) {
     return { ok: true, ref: null, message: 'We already have your enquiry. Our team will call you shortly.' };
   }
 

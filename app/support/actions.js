@@ -1,11 +1,8 @@
 'use server';
 
-import crypto from 'node:crypto';
-import fs from 'node:fs/promises';
-import path from 'node:path';
 import { z } from 'zod';
 import { checkFormToken, clientIp, hashIp, rateLimit, referenceNumber, verifyTurnstile } from '@/lib/security';
-import { save, notify } from '@/lib/store';
+import { save, saveUpload, notify } from '@/lib/store';
 
 const CATEGORIES = [
   'Academic / teaching',
@@ -31,7 +28,8 @@ const schema = z.object({
   consent: z.literal('yes', { errorMap: () => ({ message: 'Please confirm the declaration.' }) }),
 });
 
-const MAX_FILE = 5 * 1024 * 1024;
+// Vercel rejects request bodies over 4.5 MB, and the rest of the form needs room too.
+const MAX_FILE = 3 * 1024 * 1024;
 /** Verify file type from its first bytes (magic numbers), never from the name. */
 function sniff(buf) {
   if (buf.subarray(0, 5).toString() === '%PDF-') return 'pdf';
@@ -48,7 +46,7 @@ export async function submitGrievance(prev, formData) {
   if (!checkFormToken(formData.get('_t'), 5000)) return { ok: false, message: 'The form expired or was sent too quickly. Please try again.', fields };
   const ip = await clientIp();
   if (!(await verifyTurnstile(formData.get('cf-turnstile-response'), ip))) return { ok: false, message: 'Please complete the verification check.', fields };
-  if (!rateLimit(`grv:ip:${ip}`, 3, 30 * 60 * 1000)) return { ok: false, message: 'Too many submissions. Please try again later or contact the grievance cell directly.', fields };
+  if (!(await rateLimit(`grv:ip:${ip}`, 3, 30 * 60 * 1000))) return { ok: false, message: 'Too many submissions. Please try again later or contact the grievance cell directly.', fields };
 
   const parsed = schema.safeParse(fields);
   if (!parsed.success) return { ok: false, message: 'Please correct the highlighted fields.', errors: parsed.error.flatten().fieldErrors, fields };
@@ -57,16 +55,17 @@ export async function submitGrievance(prev, formData) {
   let attachment = null;
   const file = formData.get('attachment');
   if (file && typeof file === 'object' && file.size > 0) {
-    if (file.size > MAX_FILE) return { ok: false, message: 'Attachment must be 5 MB or smaller.', errors: { attachment: ['Max 5 MB.'] }, fields };
+    if (file.size > MAX_FILE) return { ok: false, message: 'Attachment must be 3 MB or smaller.', errors: { attachment: ['Max 3 MB.'] }, fields };
     const buf = Buffer.from(await file.arrayBuffer());
     const type = sniff(buf);
     if (!type) return { ok: false, message: 'Attachment must be a PDF, JPG or PNG file.', errors: { attachment: ['PDF, JPG or PNG only.'] }, fields };
     // Random name, private folder outside /public. Production: private object storage + signed URLs.
-    const key = `${crypto.randomUUID()}.${type}`;
-    const dir = path.join(process.cwd(), '.data', 'grievance-uploads');
-    await fs.mkdir(dir, { recursive: true });
-    await fs.writeFile(path.join(dir, key), buf, { mode: 0o600 });
-    attachment = { key, type, bytes: buf.length };
+    try {
+      attachment = { key: await saveUpload(buf, type), type, bytes: buf.length };
+    } catch (err) {
+      console.error('grievance attachment save failed', err);
+      return { ok: false, message: 'Sorry, we could not save your attachment just now. Please try again, or call the college office on 08647 247190.', fields };
+    }
   }
 
   const ref = referenceNumber('GRV');
